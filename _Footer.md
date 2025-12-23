@@ -27,31 +27,7 @@ This Wiki only organizes the workflow, explains each phase, and centralizes vide
 
 ---
 
-## Start here
-- **[Quickstart](01-Quickstart)** — run the pipeline quickly
-- **[Data Collection](02-Data-Collection)** — tasks, sensors, trial structure, consent/video notes
-- **[Dataset Format](03-Dataset-Format)** — folder naming, schema, labels
-- **[Pipeline Phases (1–6)](04-Pipeline-Phases)** — the complete end-to-end flow
-- **[Windowing + LOSO](05-Windowing-LOSO)** — resampling, windowing, splits/balancing
-- **[Safety Policies](06-Safety-Policies)** — P0/P1/P2 and suppression vs execution trade-offs
-- **[Robot ROS 2 Execution](07-Robot-ROS2-Execution)** — waypoint templates + autonomous replay
-- **[FAQ](09-FAQ)** — common issues and troubleshooting
 
----
-
-## Project at a glance
-### Inputs
-- EEG (multi-channel)
-- EMG (multi-channel)
-- Eye-tracking (gaze/pupil/head)
-
-### Outputs
-- Action: REST vs ACTION  
-- Task: REST + **T1–T5** intent classes  
-- Safety decision: execute vs suppress  
-- Robot: Kinova Gen3 trajectory + gripper commands (ROS 2)
-
----
 
 ## How to cite
 If you use this code/dataset, please cite the BioRob 2025 paper:
