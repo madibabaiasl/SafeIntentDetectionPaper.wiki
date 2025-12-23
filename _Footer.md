@@ -1,79 +1,64 @@
-# SafeIntentDetectionPaper (BioRob 2025) — Wiki
+# SafeIntentDetectionPaper (BioRob 2025) — Wiki Home
 
-This wiki documents the **end-to-end pipeline** for tri-modal intent recognition and real-robot execution:
-**EEG + EMG + Eye-Tracking → Intent → Safety Policy → Kinova Gen3 action**.
+Welcome! This Wiki is the **user guide** for the Safe Intent Detection project:
+**EEG + EMG + Eye-Tracking → Intent (REST/T1–T5) → Safety Policy → Kinova Gen3 execution**.
 
-It includes dataset protocol, Phase 1–6 processing/training, evaluation (LOSO), safety policies, and ROS 2 deployment.
+✅ **All code, notebooks, scripts, and instructions are already available in the GitHub repository.**  
+This Wiki only organizes the workflow, explains each phase, and centralizes videos/demos.
 
 ---
 
-## What you’ll find here
-- ✅ **Quickstart**: run the pipeline (minimal commands)
-- ✅ **Data Collection**: tasks, trial structure, sensors, consent/video notes
-- ✅ **Dataset Format**: files, naming, schema, labels
-- ✅ **Pipeline Phases (1–6)**: exact steps from raw → trained model
-- ✅ **Windowing + LOSO**: resampling, windowing, splits, balancing
-- ✅ **Safety Policies (P0–P2)**: suppression vs execution trade-offs
-- ✅ **Robot ROS 2 Execution**: waypoint templates + autonomous replay
-- ✅ **Videos & Demos**: data collection + robot trials
+## What’s included in the GitHub repo
+- Full **Phase 1–6** reproducible pipeline (notebooks + scripts)
+- Dataset processing: cleaning, synchronization, labeling, manifest/LOSO splits, deterministic preprocessing, QC, export
+- Training: **SSL pretraining → supervised fine-tuning**, robustness scenarios, safety metrics, ablations
+- Deployment: **ROS 2** integration for **Kinova Gen3** execution (trajectory replay + safety gating)
 
-Start here: **[Quickstart](01-Quickstart)**
+---
+
+## Videos (Data collection + Robot implementation)
+### 1) Data collection video
+👉 **Watch here:** [DATA_COLLECTION_VIDEO_LINK]
+
+### 2) Real robot / implementation demo video
+👉 **Watch here:** [IMPLEMENTATION_VIDEO_LINK]
+
+(See also: **[Videos & Demos](08-Videos-Demos)**)
+
+---
+
+## Start here
+- **[Quickstart](01-Quickstart)** — run the pipeline quickly
+- **[Data Collection](02-Data-Collection)** — tasks, sensors, trial structure, consent/video notes
+- **[Dataset Format](03-Dataset-Format)** — folder naming, schema, labels
+- **[Pipeline Phases (1–6)](04-Pipeline-Phases)** — the complete end-to-end flow
+- **[Windowing + LOSO](05-Windowing-LOSO)** — resampling, windowing, splits/balancing
+- **[Safety Policies](06-Safety-Policies)** — P0/P1/P2 and suppression vs execution trade-offs
+- **[Robot ROS 2 Execution](07-Robot-ROS2-Execution)** — waypoint templates + autonomous replay
+- **[FAQ](09-FAQ)** — common issues and troubleshooting
 
 ---
 
 ## Project at a glance
-
 ### Inputs
 - EEG (multi-channel)
 - EMG (multi-channel)
 - Eye-tracking (gaze/pupil/head)
 
 ### Outputs
-- Action: REST vs ACTION
-- Task: REST + T1–T5 (intent classes)
-- Safety decision (execute/suppress)
-
-### Deployment
-- ROS 2 node subscribes to predicted intent
-- Safety policy gates execution
-- Robot replays saved joint trajectories for the selected task
-
----
-
-## Repository layout (high level)
-- `Notebooks/` → full Phase 1–6 reproducible pipeline
-- `Implementation/` → minimal training/inference entry (all-subject or LOSO)
-- `workspace/ros2_kortex_ws/` → Kinova ROS 2 integration (if included)
-- `kinova_joint_data/` → recorded waypoint trajectories per task
-
----
-
-## Reproduce results (typical flow)
-1. **Phase 1**: clean & synchronize tri-modal signals
-2. **Phase 2**: label/segment trials (REST vs ACTION, task target)
-3. **Phase 3**: build manifest + TRUE LOSO splits
-4. **Phase 4**: deterministic preprocessing + caching
-5. **Phase 5**: export window shards (balanced for supervised + unbalanced for SSL)
-6. **Phase 6**: train/evaluate (SSL pretrain → supervised fine-tune), run robustness scenarios + safety metrics
-
-Details: **[Pipeline Phases (1–6)](04-Pipeline-Phases)**
-
----
-
-## Videos (recommended)
-- 🎥 Data collection video: **[link here]**
-- 🤖 Robot demo (S0–S3 + P0–P2): **[link here]**
-
-See: **[Videos & Demos](08-Videos-Demos)**
+- Action: REST vs ACTION  
+- Task: REST + **T1–T5** intent classes  
+- Safety decision: execute vs suppress  
+- Robot: Kinova Gen3 trajectory + gripper commands (ROS 2)
 
 ---
 
 ## How to cite
-If you use this code/dataset, please cite:
+If you use this code/dataset, please cite the BioRob 2025 paper:
 
-> **Paper title here**, BioRob 2025.
+> **[Paper Title Here]**, IEEE BioRob, 2025.
 
-BibTeX:
+BibTeX: Later we will update
 ```bibtex
 @inproceedings{yourkey2025,
   title={Your Title},
