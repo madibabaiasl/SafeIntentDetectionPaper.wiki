@@ -3,7 +3,7 @@
 Welcome! This Wiki is the **user guide** for the Safe Intent Detection project:
 **EEG + EMG + Eye-Tracking → Intent (REST/T1–T5) → Safety Policy → Kinova Gen3 execution**.
 
-✅ **All code, notebooks, scripts, and instructions are already available in the GitHub repository.**  
+**All code, notebooks, scripts, and instructions are already available in the GitHub repository.**  
 This Wiki only organizes the workflow, explains each phase, and centralizes videos/demos.
 
 ---
@@ -17,13 +17,9 @@ This Wiki only organizes the workflow, explains each phase, and centralizes vide
 ---
 
 ## Videos (Data collection + Robot implementation)
-### 1) Data collection video
-👉 **Watch here:** [DATA_COLLECTION_VIDEO_LINK]
+### 1) Data collection video and Real robot / implementation demo video
 
-### 2) Real robot / implementation demo video
-👉 **Watch here:** [IMPLEMENTATION_VIDEO_LINK]
-
-(See also: **[Videos & Demos](08-Videos-Demos)**)
+(See : **[Videos & Demos](08-Videos-Demos)**)
 
 ---
 
