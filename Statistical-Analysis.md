@@ -104,19 +104,13 @@ Paired Wilcoxon signed-rank tests compare **TriSaFe-Trans (all sensors)** agains
 
 
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Metric | Ours (mean±std) | TCN (mean±std) | medianΔ (Ours−TCN) | p_holm | RBC
--- | -- | -- | -- | -- | --
-task_bal_acc | 0.658±0.131 | 0.478±0.132 | +0.1493 | 1.335e-05 | 1.000
-task_macro_f1 | 0.637±0.143 | 0.435±0.150 | +0.1821 | 1.335e-05 | 1.000
-task_acc | 0.724±0.165 | 0.576±0.206 | +0.1256 | 0.004253 | 0.800
-action_bal_acc | 0.879±0.128 | 0.784±0.166 | +0.0958 | 0.07993 | 0.562
-action_macro_f1 | 0.870±0.153 | 0.753±0.217 | +0.0977 | 0.07993 | 0.562
-action_acc | 0.880±0.127 | 0.786±0.162 | +0.0940 | 0.07993 | 0.543
-action_auprc | 0.985±0.033 | 0.951±0.058 | +0.0249 | 0.01944 | 0.695
+| Metric | Ours (mean±std) | TCN (mean±std) | medianΔ (Ours−TCN) | p_holm | RBC |
+|---|---:|---:|---:|---:|---:|
+| task_bal_acc | 0.658±0.131 | 0.478±0.132 | +0.1493 | 1.335e-05 | 1.000 |
+| task_macro_f1 | 0.637±0.143 | 0.435±0.150 | +0.1821 | 1.335e-05 | 1.000 |
+| task_acc | 0.724±0.165 | 0.576±0.206 | +0.1256 | 0.004253 | 0.800 |
+| action_bal_acc | 0.879±0.128 | 0.784±0.166 | +0.0958 | 0.07993 | 0.562 |
+| action_macro_f1 | 0.870±0.153 | 0.753±0.217 | +0.0977 | 0.07993 | 0.562 |
+| action_acc | 0.880±0.127 | 0.786±0.162 | +0.0940 | 0.07993 | 0.543 |
+| action_auprc | 0.985±0.033 | 0.951±0.058 | +0.0249 | 0.01944 | 0.695 |
 
-</body></html><!--EndFragment-->
-</body>
-</html>
