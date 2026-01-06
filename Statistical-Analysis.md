@@ -104,13 +104,25 @@ Paired Wilcoxon signed-rank tests compare **TriSaFe-Trans (all sensors)** agains
 
 
 
-| Metric | Ours (mean±std) | TCN (mean±std) | medianΔ (Ours−TCN) | p_holm | RBC |
-|---|---:|---:|---:|---:|---:|
-| task_bal_acc | 0.658±0.131 | 0.478±0.132 | +0.1493 | 1.335e-05 | 1.000 |
-| task_macro_f1 | 0.637±0.143 | 0.435±0.150 | +0.1821 | 1.335e-05 | 1.000 |
-| task_acc | 0.724±0.165 | 0.576±0.206 | +0.1256 | 0.004253 | 0.800 |
-| action_bal_acc | 0.879±0.128 | 0.784±0.166 | +0.0958 | 0.07993 | 0.562 |
-| action_macro_f1 | 0.870±0.153 | 0.753±0.217 | +0.0977 | 0.07993 | 0.562 |
-| action_acc | 0.880±0.127 | 0.786±0.162 | +0.0940 | 0.07993 | 0.543 |
-| action_auprc | 0.985±0.033 | 0.951±0.058 | +0.0249 | 0.01944 | 0.695 |
+<table>
+  <thead>
+    <tr>
+      <th align="left">Metric</th>
+      <th align="right">Ours (mean±std)</th>
+      <th align="right">TCN (mean±std)</th>
+      <th align="right">medianΔ (Ours−TCN)</th>
+      <th align="right">p_holm</th>
+      <th align="right">RBC</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>task_bal_acc</td><td align="right">0.658±0.131</td><td align="right">0.478±0.132</td><td align="right">+0.1493</td><td align="right">1.335e-05</td><td align="right">1.000</td></tr>
+    <tr><td>task_macro_f1</td><td align="right">0.637±0.143</td><td align="right">0.435±0.150</td><td align="right">+0.1821</td><td align="right">1.335e-05</td><td align="right">1.000</td></tr>
+    <tr><td>task_acc</td><td align="right">0.724±0.165</td><td align="right">0.576±0.206</td><td align="right">+0.1256</td><td align="right">0.004253</td><td align="right">0.800</td></tr>
+    <tr><td>action_bal_acc</td><td align="right">0.879±0.128</td><td align="right">0.784±0.166</td><td align="right">+0.0958</td><td align="right">0.07993</td><td align="right">0.562</td></tr>
+    <tr><td>action_macro_f1</td><td align="right">0.870±0.153</td><td align="right">0.753±0.217</td><td align="right">+0.0977</td><td align="right">0.07993</td><td align="right">0.562</td></tr>
+    <tr><td>action_acc</td><td align="right">0.880±0.127</td><td align="right">0.786±0.162</td><td align="right">+0.0940</td><td align="right">0.07993</td><td align="right">0.543</td></tr>
+    <tr><td>action_auprc</td><td align="right">0.985±0.033</td><td align="right">0.951±0.058</td><td align="right">+0.0249</td><td align="right">0.01944</td><td align="right">0.695</td></tr>
+  </tbody>
+</table>
 
