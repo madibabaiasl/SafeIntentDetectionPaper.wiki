@@ -126,3 +126,4 @@ Paired Wilcoxon signed-rank tests compare **TriSaFe-Trans (all sensors)** agains
   </tbody>
 </table>
 
+**Why TriSaFe-Trans is best vs TCN:** It improves every metric (all medianΔ > 0). After Holm correction across 7 metrics, the gains remain statistically significant for **task decoding** (Task Bal-Acc/Macro-F1/Acc) and **action AUPRC**, while action accuracy/F1 metrics are still improved but do not survive the stricter Holm threshold.
