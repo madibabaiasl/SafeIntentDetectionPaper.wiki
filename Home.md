@@ -38,7 +38,7 @@ TriSaFe-Trans is a safety-aware multimodal intent recognition pipeline for assis
   - ET: MLP → BiGRU
 - Feature-wise modality gating: produces per-feature gates α and a per-modality reliability vector γ (used by safety policies).
 - Gated cross-modal fusion transformer: concatenates modality tokens + CLS token; attention is gated by scaling keys/values using the gate matrix.
-- Hybrid deep + engineered feature injection: projected f^{eeg} and f^{emg} can be injected into the fused representation.
+- Hybrid deep + engineered feature injection: projected {eeg} and {emg} can be injected into the fused representation.
 - Outputs: joint prediction of
   - Action head: REST vs ACTION
   - Task head: REST + five tasks
