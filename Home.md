@@ -50,7 +50,7 @@ Figure: Tri-modal safety-aware data processing and evaluation pipeline. Raw EEG,
 
 <img width="1281" height="443" alt="Model" src="https://github.com/user-attachments/assets/e15ba4b8-bebc-4101-ab89-63af5839a1cf" />
 
-
+Figure: TriSaFe-Trans architecture. Modality-specific encoders map EEG, EMG, and eye-tracking windows to token embeddings, which are fused by a gated cross-modal transformer. Feature-wise gates modulate attention to improve robustness when a modality is noisy or missing. The fused representation jointly predicts action and task intent, and the resulting gate- and uncertainty-based signals guide safety policies (P0--P2). CLS denotes the classification token.
 
 ### Training
 - Stage 1 (SSL pretraining): multi-objective self-supervised learning on unbalanced windows using
