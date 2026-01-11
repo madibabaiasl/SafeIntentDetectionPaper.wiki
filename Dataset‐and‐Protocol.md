@@ -1,5 +1,3 @@
-# Dataset
-
 
 ## Data collection video
 
