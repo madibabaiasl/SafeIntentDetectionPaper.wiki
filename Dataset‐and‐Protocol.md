@@ -6,6 +6,7 @@
 ## Tasks (T1–T5)
 
 - T1 (Clock): reaching toward a tabletop clock and grasping it.
+
 https://github.com/user-attachments/assets/a3d2c7b7-eb6a-4659-83e6-c0eec506972a
 
 - T2 (Bottle): picking up a dropped apple juice bottle and placing it back onto the table.
