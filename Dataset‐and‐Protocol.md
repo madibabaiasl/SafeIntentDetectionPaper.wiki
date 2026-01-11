@@ -3,20 +3,36 @@
 
 ## Data collection video
 
+## Tasks (T1–T5)
 
-https://github.com/user-attachments/assets/237022fc-258d-4387-86a2-d6f4180158c3
+- T1 (Clock): reaching toward a tabletop clock and grasping it.
+https://github.com/user-attachments/assets/a3d2c7b7-eb6a-4659-83e6-c0eec506972a
 
+- T2 (Bottle): picking up a dropped apple juice bottle and placing it back onto the table.
 
-https://github.com/user-attachments/assets/722aa409-b44e-4efb-91cd-742116779268
-
-
-https://github.com/user-attachments/assets/8471aa10-d742-4837-96f2-18330356b74f
-
-
-https://github.com/user-attachments/assets/9f84bec9-e528-44d3-9ed3-20a236628d88
+https://github.com/user-attachments/assets/8ed42c4c-17ec-424c-ab20-73642f78271a
 
 
-https://github.com/user-attachments/assets/f8746d17-0f6f-481f-9140-8152fd764902
+- T3 (Fan): pressing the fan power button to toggle it on and off.
+
+https://github.com/user-attachments/assets/067b4e59-114c-4c14-b1a5-bbdbf27f78a3
+
+
+- T4 (Plant): adjusting or repositioning a plant on the shelf.
+
+https://github.com/user-attachments/assets/a031f215-a1db-4d72-be7a-5518a0b17722
+
+
+- T5 (Wave): performing a greeting gesture by waving the hand.
+
+https://github.com/user-attachments/assets/1e49ade9-a1d3-452a-8b08-97f9da2eb069
+
+
+
+
+
+
+
 
 
 
