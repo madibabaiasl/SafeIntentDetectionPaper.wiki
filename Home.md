@@ -32,6 +32,10 @@ TriSaFe-Trans is a safety-aware multimodal intent recognition pipeline for assis
   - EEG: compact PSD/bandpower (+ Hjorth) features 
   - EMG: time-domain envelope features (e.g., RMS, MAV, WL)
 
+<img width="1302" height="479" alt="over" src="https://github.com/user-attachments/assets/4d6d4ca5-ab3c-4a5a-be4b-871cdae6deb0" />
+
+
+
 ### TriSaFe-Trans model
 - Modality encoders:
   - EEG/EMG: lightweight TCN → GRU
