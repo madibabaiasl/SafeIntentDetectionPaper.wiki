@@ -29,8 +29,8 @@ TriSaFe-Trans is a safety-aware multimodal intent recognition pipeline for assis
   - EMG: high-pass (>20 Hz), rectify, low-pass (5–10 Hz) to form envelope, z-normalize
   - ET: blink/validity handling with short-gap interpolation, gaze normalization, smoothing
 - Engineered features (per window):
-  - EEG: compact PSD/bandpower (+ Hjorth) features → f^{eeg}
-  - EMG: time-domain envelope features (e.g., RMS, MAV, WL) → f^{emg}
+  - EEG: compact PSD/bandpower (+ Hjorth) features 
+  - EMG: time-domain envelope features (e.g., RMS, MAV, WL)
 
 ### TriSaFe-Trans model
 - Modality encoders:
