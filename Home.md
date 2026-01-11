@@ -43,7 +43,7 @@ TriSaFe-Trans is a safety-aware multimodal intent recognition pipeline for assis
   - Action head: REST vs ACTION
   - Task head: REST + five tasks
 
-<img width="1281" height="593" alt="Model" src="https://github.com/user-attachments/assets/e15ba4b8-bebc-4101-ab89-63af5839a1cf" />
+<img width="1281" height="493" alt="Model" src="https://github.com/user-attachments/assets/e15ba4b8-bebc-4101-ab89-63af5839a1cf" />
 
 ### Training
 - Stage 1 (SSL pretraining): multi-objective self-supervised learning on unbalanced windows using
