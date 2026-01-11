@@ -1,6 +1,6 @@
 Welcome to the SafeIntentDetectionPaper wiki!
 
-## Project summary
+## Paper summary
 
 TriSaFe-Trans is a safety-aware multimodal intent recognition pipeline for assistive robotics that fuses synchronized EEG, EMG, and eye-tracking (ET) to (1) decode action intent (REST vs. ACTION) and (2) decode task intent (REST + five assistive tasks), then applies an explicit execute/stop safety policy to gate robot execution.
 
