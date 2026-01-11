@@ -34,6 +34,7 @@ TriSaFe-Trans is a safety-aware multimodal intent recognition pipeline for assis
 
 <img width="1302" height="400" alt="over" src="https://github.com/user-attachments/assets/4d6d4ca5-ab3c-4a5a-be4b-871cdae6deb0" />
 
+Figure: Tri-modal safety-aware data processing and evaluation pipeline. Raw EEG, EMG, and eye-tracking streams are acquired and temporally synchronized (A–B) to enable aligned multimodal analysis. A hidden semi-Markov model (HSMM) segments continuous data into REST and ACTION states (C), providing robust intent boundaries. The synchronized signals are windowed and split using a leave-one-subject-out (LOSO) protocol (D) to support subject-independent evaluation. Deterministic, modality-specific preprocessing ensures consistent and reproducible inputs (E). Balanced supervised windows are then used for safety-aware LOSO training and evaluation with explicit safety policies and metrics (F), enabling policy-level assessment of unsafe actions and missed intent. BP/HP/LP = Band-pass/High-pass/Low-pass filter, CAR = Common Average Referencing, Interp = interpolation, and vel = velocity.
 
 
 ### TriSaFe-Trans model
@@ -49,7 +50,7 @@ TriSaFe-Trans is a safety-aware multimodal intent recognition pipeline for assis
 
 <img width="1281" height="443" alt="Model" src="https://github.com/user-attachments/assets/e15ba4b8-bebc-4101-ab89-63af5839a1cf" />
 
-Tri-modal safety-aware data processing and evaluation pipeline. Raw EEG, EMG, and eye-tracking streams are acquired and temporally synchronized (A–B) to enable aligned multimodal analysis. A hidden semi-Markov model (HSMM) segments continuous data into REST and ACTION states (C), providing robust intent boundaries. The synchronized signals are windowed and split using a leave-one-subject-out (LOSO) protocol (D) to support subject-independent evaluation. Deterministic, modality-specific preprocessing ensures consistent and reproducible inputs (E). Balanced supervised windows are then used for safety-aware LOSO training and evaluation with explicit safety policies and metrics (F), enabling policy-level assessment of unsafe actions and missed intent. BP/HP/LP = Band-pass/High-pass/Low-pass filter, CAR = Common Average Referencing, Interp = interpolation, and vel = velocity.
+
 
 ### Training
 - Stage 1 (SSL pretraining): multi-objective self-supervised learning on unbalanced windows using
