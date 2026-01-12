@@ -43,4 +43,3 @@ TriSaFe-Trans fuses synchronized EEG, EMG, and eye-tracking to decode action (RE
 
 <hr>
 
-<hr>
