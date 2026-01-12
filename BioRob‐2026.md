@@ -15,13 +15,13 @@
 </p>
 
 <p align="center">
-  Saint Louis University (Aerospace & Mechanical Engineering)
-</p>
+  Saint Louis University (Aerospace & Mechanical Engineering)</p>
 
 <p align="center">
   <a href="WIKI_HOME_LINK"><img src="https://img.shields.io/badge/Wiki-Home-lightgrey" alt="Wiki Home"></a>
   <a href="PAPER_PDF_LINK"><img src="https://img.shields.io/badge/Paper-PDF-blue" alt="Paper PDF"></a>
   <a href="PAPER_ARXIV_LINK"><img src="https://img.shields.io/badge/arXiv-Preprint-b31b1b" alt="arXiv"></a>
+  <a href="https://github.com/madibabaiasl/SafeIntentDetectionPaper"><img src="https://img.shields.io/badge/Code-GitHub-black" alt="Code"></a>
 </p>
 
 <p align="center">
@@ -39,6 +39,12 @@
 
 <p>
 TriSaFe-Trans fuses synchronized EEG, EMG, and eye-tracking to decode action (REST vs ACTION) and task (REST + T1–T5), and gates robot execution using explicit safety policies (P0–P2) evaluated under sensor-dropout scenarios (S0–S3).
+</p>
+
+<hr>
+
+<p>
+Code: https://github.com/madibabaiasl/SafeIntentDetectionPaper
 </p>
 
 <hr>
