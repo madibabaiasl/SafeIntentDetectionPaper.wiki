@@ -2,7 +2,6 @@
   <img src="https://github.com/user-attachments/assets/fe64ae87-edf5-42a9-a95b-0d2866c03e44" width="220" alt="TriSaFe-Trans logo" />
 </p>
 
-
 <h1 align="center">
   TriSaFe-Trans: A Safety-Aware Multimodal Intent Recognition Pipeline for Assistive Robotics
 </h1>
@@ -20,10 +19,10 @@
 </p>
 
 <p align="center">
-  <a href="PAPER_LINK"><img src="https://img.shields.io/badge/Paper-PDF-blue" alt="Paper"></a>
-  <a href="DATASET_LINK"><img src="https://img.shields.io/badge/Dataset-Download-green" alt="Dataset"></a>
-  <a href="CODE_LINK"><img src="https://img.shields.io/badge/Code-GitHub-black" alt="Code"></a>
-  <a href="https://youtu.be/PHpxYUBzRHQ"><img src="https://img.shields.io/badge/Video-YouTube-red" alt="Video"></a>
+  <a href="https://github.com/madibabaiasl/SafeIntentDetectionPaper/wiki/Paper-Summary"><img src="https://img.shields.io/badge/Paper%20Summary-Wiki-blue" alt="Paper Summary"></a>
+  <a href="https://github.com/madibabaiasl/SafeIntentDetectionPaper/wiki/Dataset%E2%80%90and%E2%80%90Protocol"><img src="https://img.shields.io/badge/Dataset%20%26%20Protocol-Wiki-green" alt="Dataset & Protocol"></a>
+  <a href="https://github.com/madibabaiasl/SafeIntentDetectionPaper/wiki/Project's-Video"><img src="https://img.shields.io/badge/Project%20Video-Wiki-red" alt="Project Video"></a>
+  <a href="https://github.com/madibabaiasl/SafeIntentDetectionPaper/wiki/Statistical-Analysis"><img src="https://img.shields.io/badge/Statistical%20Analysis-Wiki-purple" alt="Statistical Analysis"></a>
 </p>
 
 <hr>
