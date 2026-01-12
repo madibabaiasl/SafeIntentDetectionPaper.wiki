@@ -7,7 +7,7 @@
 </h1>
 
 <p align="center">
-  BioRob 2025
+  BioRob 2026
 </p>
 
 <p align="center">
@@ -16,6 +16,12 @@
 
 <p align="center">
   Saint Louis University (Aerospace & Mechanical Engineering), Saint Louis University (Aviation Science)
+</p>
+
+<p align="center">
+  <a href="WIKI_HOME_LINK"><img src="https://img.shields.io/badge/Wiki-Home-lightgrey" alt="Wiki Home"></a>
+  <a href="PAPER_PDF_LINK"><img src="https://img.shields.io/badge/Paper-PDF-blue" alt="Paper PDF"></a>
+  <a href="PAPER_ARXIV_LINK"><img src="https://img.shields.io/badge/arXiv-Preprint-b31b1b" alt="arXiv"></a>
 </p>
 
 <p align="center">
