@@ -43,8 +43,4 @@ TriSaFe-Trans fuses synchronized EEG, EMG, and eye-tracking to decode action (RE
 
 <hr>
 
-<p>
-Code: https://github.com/madibabaiasl/SafeIntentDetectionPaper
-</p>
-
 <hr>
