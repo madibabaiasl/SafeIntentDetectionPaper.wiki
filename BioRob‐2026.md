@@ -28,7 +28,7 @@
 <hr>
 
 <p align="center">
-  <img src="TEASER_IMAGE_URL" width="100%" alt="TriSaFe-Trans overview teaser" />
+  <img src="https://github.com/user-attachments/assets/e1a419c5-4bdf-484a-86b3-648abed42fed" width="100%" alt="TriSaFe-Trans overview teaser" />
 </p>
 
 <p>
