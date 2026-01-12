@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  Saint Louis University (Aerospace & Mechanical Engineering), Saint Louis University
+  Saint Louis University (Aerospace & Mechanical Engineering)
 </p>
 
 <p align="center">
