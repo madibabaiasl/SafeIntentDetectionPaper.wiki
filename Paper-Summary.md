@@ -1,4 +1,4 @@
-Welcome to the SafeIntentDetectionPaper wiki!
+
 
 <img width="1332" height="328" alt="summary" src="https://github.com/user-attachments/assets/c9b99a61-6fea-4be2-a312-e40a5b101472" />
 
