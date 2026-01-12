@@ -36,11 +36,3 @@ TriSaFe-Trans fuses synchronized EEG, EMG, and eye-tracking to decode action (RE
 </p>
 
 <hr>
-
-<h2>Highlights</h2>
-
-<ul>
-  <li>Tri-modal reliability-gated fusion (EEG + EMG + eye-tracking) for robust intent decoding</li>
-  <li>Policy-level safety evaluation with execute/stop decisions and safety metrics</li>
-  <li>ROS 2 execution pipeline for Kinova Gen3 + Robotiq gripper with policy-gated execution</li>
-</ul>
