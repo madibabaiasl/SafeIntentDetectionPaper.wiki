@@ -1,8 +1,6 @@
 ## Statistical significance vs baselines (Paired Wilcoxon, LOSO folds)
 
 
-## Statistical analysis
-
 Across n = 20 common LOSO folds, paired Wilcoxon signed-rank tests (Holm-corrected across metrics) show that TriSaFe-Trans (all sensors) consistently improves over the baselines: every reported comparison has medianΔ = median(TriSaFe-Trans − baseline) > 0 (positive means TriSaFe-Trans is better). Against GRU(all) and Hybrid(all), TriSaFe-Trans achieves Holm-significant gains on all reported metrics (max p_holm = 0.04276 for GRU(all) and 0.0007839 for Hybrid(all)), with positive rank-biserial correlation (RBC) indicating improvements (GRU(all): RBC 0.581–0.857; Hybrid(all): RBC 0.848–1.000). Against TCN(all), TriSaFe-Trans improves every metric, with Holm-significant gains in task decoding (task_bal_acc medianΔ +0.1493, p_holm 1.335e-05, RBC 1.000; task_macro_f1 medianΔ +0.1821, p_holm 1.335e-05, RBC 1.000; task_acc medianΔ +0.1256, p_holm 0.004253, RBC 0.800) and a Holm-significant improvement in action AUPRC (medianΔ +0.0249, p_holm 0.01944, RBC 0.695). Action balanced accuracy / macro-F1 / accuracy also improve versus TCN(all), but do not remain significant after Holm correction (p_holm = 0.07993).
 
 Notes:
