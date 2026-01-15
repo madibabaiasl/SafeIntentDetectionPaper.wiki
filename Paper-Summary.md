@@ -1,6 +1,6 @@
 
 
-<img width="1332" height="328" alt="summary" src="https://github.com/user-attachments/assets/c9b99a61-6fea-4be2-a312-e40a5b101472" />
+<img width="1332" height="300" alt="summary" src="https://github.com/user-attachments/assets/c9b99a61-6fea-4be2-a312-e40a5b101472" />
 
 Figure: TriSaFe-Trans pipeline. \textbf{Left:} Synchronized EEG, EMG, and eye-tracking data collected during assistive tasks, capturing complementary neural, muscular, and gaze-based intent cues. \textbf{Middle:} A tri-modal model decodes action and task intent from aligned sensor windows and applies a safety policy that gates robot execution by selecting between action and stop. \textbf{Right:} Evaluation on representative assistive manipulation tasks, demonstrating safe translation of inferred intent into physical robot actions.
 
@@ -36,7 +36,7 @@ TriSaFe-Trans is a safety-aware multimodal intent recognition pipeline for assis
   - EEG: compact PSD/bandpower (+ Hjorth) features 
   - EMG: time-domain envelope features (e.g., RMS, MAV, WL)
 
-<img width="1302" height="400" alt="over" src="https://github.com/user-attachments/assets/4d6d4ca5-ab3c-4a5a-be4b-871cdae6deb0" />
+<img width="1302" height="370" alt="over" src="https://github.com/user-attachments/assets/4d6d4ca5-ab3c-4a5a-be4b-871cdae6deb0" />
 
 Figure: Tri-modal safety-aware data processing and evaluation pipeline. Raw EEG, EMG, and eye-tracking streams are acquired and temporally synchronized (A–B) to enable aligned multimodal analysis. A hidden semi-Markov model (HSMM) segments continuous data into REST and ACTION states (C), providing robust intent boundaries. The synchronized signals are windowed and split using a leave-one-subject-out (LOSO) protocol (D) to support subject-independent evaluation. Deterministic, modality-specific preprocessing ensures consistent and reproducible inputs (E). Balanced supervised windows are then used for safety-aware LOSO training and evaluation with explicit safety policies and metrics (F), enabling policy-level assessment of unsafe actions and missed intent. BP/HP/LP = Band-pass/High-pass/Low-pass filter, CAR = Common Average Referencing, Interp = interpolation, and vel = velocity.
 
@@ -52,7 +52,7 @@ Figure: Tri-modal safety-aware data processing and evaluation pipeline. Raw EEG,
   - Action head: REST vs ACTION
   - Task head: REST + five tasks
 
-<img width="1281" height="443" alt="Model" src="https://github.com/user-attachments/assets/e15ba4b8-bebc-4101-ab89-63af5839a1cf" />
+<img width="1281" height="413" alt="Model" src="https://github.com/user-attachments/assets/e15ba4b8-bebc-4101-ab89-63af5839a1cf" />
 
 Figure: TriSaFe-Trans architecture. Modality-specific encoders map EEG, EMG, and eye-tracking windows to token embeddings, which are fused by a gated cross-modal transformer. Feature-wise gates modulate attention to improve robustness when a modality is noisy or missing. The fused representation jointly predicts action and task intent, and the resulting gate- and uncertainty-based signals guide safety policies (P0--P2). CLS denotes the classification token.
 
