@@ -86,4 +86,4 @@ Figure: TriSaFe-Trans architecture. Modality-specific encoders map EEG, EMG, and
 
 ### Release and demo
 - Upon acceptance, dataset and code will be released at: https://github.com/madibabaiasl/SafeIntentDetectionPaper
-- Video demo: https://youtu.be/PHpxYUBzRHQ
+- Video demo: https://youtu.be/SN-F9XIe3hM
