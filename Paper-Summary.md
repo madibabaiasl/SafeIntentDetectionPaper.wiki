@@ -2,7 +2,7 @@
 
 <img width="1332" height="300" alt="summary" src="https://github.com/user-attachments/assets/c9b99a61-6fea-4be2-a312-e40a5b101472" />
 
-Figure: TriSaFe-Trans pipeline. \textbf{Left:} Synchronized EEG, EMG, and eye-tracking data collected during assistive tasks, capturing complementary neural, muscular, and gaze-based intent cues. \textbf{Middle:} A tri-modal model decodes action and task intent from aligned sensor windows and applies a safety policy that gates robot execution by selecting between action and stop. \textbf{Right:} Evaluation on representative assistive manipulation tasks, demonstrating safe translation of inferred intent into physical robot actions.
+Figure: TriSaFe-Trans pipeline. Left: Synchronized EEG, EMG, and eye-tracking data collected during assistive tasks, capturing complementary neural, muscular, and gaze-based intent cues. Middle: A tri-modal model decodes action and task intent from aligned sensor windows and applies a safety policy that gates robot execution by selecting between action and stop. Right: Evaluation on representative assistive manipulation tasks, demonstrating safe translation of inferred intent into physical robot actions.
 
 ## Paper summary
 
